@@ -2,4 +2,4 @@ Welcome to the ACM Splash Pages Backend Wiki! The purple team here at ACM Side P
 
 The Purple Team Backend team consists of the following developers: Alvin Wang, William Duan, and Brian Lam
 
-This project is done in collaboration with the Purple Team Frontend team, whose repository can be found [here!](https://github.com/acmucsd/purple-team-frontend).
+This project is done in collaboration with the Purple Team Frontend team, whose repository can be found [here!](https://github.com/acmucsd/purple-team-frontend)
